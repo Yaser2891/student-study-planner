@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Study Planner | Tasks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Study Planner</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="tasks.html">Tasks</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h2>My Study Tasks</h2>
+    <p id="taskCounter" style="text-align:center; font-weight:bold;"></p>
+    <p class="page-intro">
+      Add your study tasks below. The website saves your tasks in localStorage,
+      so they remain after refreshing the page.
+    </p>
+
+    <div class="task-box">
+      <input type="text" id="taskInput" placeholder="Enter a new task..." />
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Study Planner.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
